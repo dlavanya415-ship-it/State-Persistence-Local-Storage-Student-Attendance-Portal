@@ -1,0 +1,6 @@
+{
+  "name": "Rollcall Ledger — Student Attendance Portal",
+  "description": "High-scale Student Attendance Portal with quota-safe, versioned localStorage and sessionStorage persistence across 60,000 indexed records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
